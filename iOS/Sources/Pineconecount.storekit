@@ -1,0 +1,29 @@
+{
+  "identifier" : "Pineconecount",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "pineconecount_pro",
+      "localizations" : [
+        {
+          "description" : "Multi-year mast-year trend chart and per-tree tracking",
+          "displayName" : "Pinecone Count Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.shimondeitel.pineconecount.pro",
+      "referenceName" : "Pinecone Count Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_locale" : "en_US"
+  },
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
